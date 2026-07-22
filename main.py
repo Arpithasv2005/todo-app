@@ -75,7 +75,7 @@ def main():
         elif choice == "3":
             delete_task(tasks)
         elif choice == "4":
-            print("Goodbye 👋")
+            print("Goodbye ")
             break
         else:
             print("Invalid choice! ❌")
